@@ -1,15 +1,17 @@
 import { Component, ViewChild, ElementRef, Input, Output, EventEmitter, OnChanges, AfterViewInit } from '@angular/core';
 import { FormioCore as Formio, Webform, Form } from '@formio/js';
-import { Form as formType, Submission } from '@formio/core/types';
+// Remove the problematic import line
+// import { Form as formType, Submission } from '@formio/core/types';
 
+// Instead, use local type definitions or any type
 @Component({
     selector: 'formio',
     template: '<div #formio></div>'
 })
 export class FormioComponent implements AfterViewInit {
     @Input() src?: string;
-    @Input() form?: formType | null;
-    @Input() submission?: Submission | null;
+    @Input() form?: any; // Use 'any' type or define locally
+    @Input() submission?: any; // Use 'any' type or define locally
     @Input() url?: string;
     @Input() options?: Form['options'] = {};
     @Output() ready = new EventEmitter<Webform>();

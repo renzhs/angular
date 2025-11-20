@@ -12,7 +12,9 @@ import { FormioBaseComponent } from './FormioBaseComponent';
 
 @NgModule({
     imports: [
-        CommonModule,
+        CommonModule
+    ],
+    declarations: [
         FormioComponent,
         FormioReportComponent,
         FormioBaseComponent,
